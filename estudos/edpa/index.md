@@ -6,7 +6,7 @@ title: "EDPA — Estruturas de Dados e Projeto de Algoritmos"
 
 ## Estruturas de Dados e Projeto de Algoritmos
 
-Diário de estudos da disciplina de mestrado (UFG, ementa do Prof. Humberto Longo), em 14 semanas: teoria, exercícios e implementação em C++.
+Diário de estudos da disciplina de mestrado (UFG), em 14 semanas: teoria, exercícios e implementação em C++.
 
 | Semana | Fase | Tema | Status |
 | --- | --- | --- | --- |
