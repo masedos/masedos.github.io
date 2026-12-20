@@ -21,7 +21,7 @@ Data Scientist focused on turning data into decisions: exploratory analysis, mac
 
 Diários de estudo, escritos por mim, semana a semana.
 
-- [Estruturas de Dados e Projeto de Algoritmos (EDPA)](estudos/edpa/index.md) — mestrado, 14 semanas: teoria, exercícios e implementação em C++
+- [Estruturas de Dados e Projeto de Algoritmos (EDPA)](estudos/edpa/index.md) — estudo de férias, preparação para o mestrado: teoria, exercícios e implementação em C++
 
 ---
 
