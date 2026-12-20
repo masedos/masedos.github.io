@@ -2,8 +2,6 @@
 
 Data Scientist focused on turning data into decisions: exploratory analysis, machine learning, and end-to-end ML pipelines. Below is a selection of projects, certifications, and continuing education that reflect that work.
 
-📫 [masedos@gmail.com](mailto:masedos@gmail.com) · [LinkedIn](http://www.linkedin.com/in/masedos) · [GitHub](https://github.com/masedos)
-
 **Navegação:** [Estudos](estudos/index.md) · [Artigos](#artigos) · [Projects](#projects) · [Certifications](#featured-certifications)
 
 ---
