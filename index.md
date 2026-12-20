@@ -4,6 +4,8 @@ Data Scientist focused on turning data into decisions: exploratory analysis, mac
 
 📫 [masedos@gmail.com](mailto:masedos@gmail.com) · [LinkedIn](http://www.linkedin.com/in/masedos) · [GitHub](https://github.com/masedos)
 
+**Navegação:** [Estudos](estudos/index.md) · [Artigos](#artigos) · [Projects](#projects) · [Certifications](#featured-certifications)
+
 ---
 
 ### Skills
@@ -12,6 +14,14 @@ Data Scientist focused on turning data into decisions: exploratory analysis, mac
 - **Machine Learning:** classification, regression, recommendation systems, time series
 - **Data Engineering & MLOps:** Spark, Streamlit, ML pipeline productionization
 - **Visualization:** Matplotlib, data storytelling, dashboards
+
+---
+
+### Estudos
+
+Diários de estudo, escritos por mim, semana a semana.
+
+- [Estruturas de Dados e Projeto de Algoritmos (EDPA)](estudos/edpa/index.md) — mestrado, 14 semanas: teoria, exercícios e implementação em C++
 
 ---
 
