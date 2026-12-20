@@ -7,14 +7,23 @@ Data Scientist · Machine Learning · Data Engineering
 
 Data Scientist focused on turning data into decisions: exploratory analysis, machine learning, and end-to-end ML pipelines. Below is a selection of projects, certifications, and continuing education that reflect that work.
 
-📫 [masedos@gmail.com](mailto:masedos@gmail.com) · [LinkedIn](http://www.linkedin.com/in/masedos) · [GitHub](https://github.com/masedos)
+📫 [masedos@gmail.com](mailto:masedos@gmail.com) · [LinkedIn](http://www.linkedin.com/in/masedos) · [GitHub](https://github.com/masedos) · [Lattes](https://lattes.cnpq.br/8675414946394552)
 {: .hero-contact}
 
 </header>
 
 <nav class="site-nav" markdown="1">
-[Skills](#skills) [Projects](#projects) [Estudos](#estudos) [Artigos](#artigos) [Certifications](#featured-certifications) [Education](#continuing-education)
+[About](#about) [Skills](#skills) [Projects](#projects) [Estudos](#estudos) [Artigos](#artigos) [Certifications](#featured-certifications) [Courses](#continuing-education)
 </nav>
+
+### About
+
+Bachelor's degree in Computer Science, with an emphasis on Network Administration and Management, from the Pontifical Catholic University of Goiás (PUC Goiás), and an MBA in Information Technology Governance from IPOG. Works on the development and applied research of computational solutions, focusing on Retrieval-Augmented Generation (RAG), Computer Vision, Artificial Intelligence, process automation, and systems integration. Has scientific publications in Artificial Intelligence, Deep Learning, Data Science, Data Mining, Computer Vision, and Explainable AI (XAI).
+
+#### Academic Background
+
+- **MBA in Information Technology Governance** (specialization) — IPOG
+- **B.Sc. in Computer Science**, emphasis on Network Administration and Management — PUC Goiás
 
 ### Skills
 
@@ -134,5 +143,5 @@ Estudo de férias, preparação para o mestrado: teoria, exercícios e implement
 </details>
 
 <footer class="site-footer" markdown="1">
-© Fernandes Macedo Ribeiro · [masedos@gmail.com](mailto:masedos@gmail.com)
+© Fernandes Macedo Ribeiro · [masedos@gmail.com](mailto:masedos@gmail.com) · [Lattes](https://lattes.cnpq.br/8675414946394552)
 </footer>

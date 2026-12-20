@@ -234,3 +234,8 @@ a:hover {
   .markdown-body .hero-name { font-size: 1.8rem; }
   #theme-toggle { top: auto; bottom: 16px; }
 }
+
+.markdown-body h3 + p + h4,
+.markdown-body p + h4 {
+  margin-top: 1.5rem;
+}
